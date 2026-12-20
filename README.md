@@ -2,7 +2,7 @@
 
 A tiny arcade app with two original HTML5 games. No installs, no sign-ups, no dependencies. Just open it and play.
 
-**▶️ Play now:** `https://YOUR-USERNAME.github.io/game-hub/`
+**▶️ Play now:** `[Play](https://gamesetw.github.io/Flip-blob/)`
 
 ---
 
